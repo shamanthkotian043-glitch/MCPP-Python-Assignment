@@ -4,8 +4,8 @@
 **Assignment:** Python Programs with Git & GitHub
 
 ## Student details
-- **Name:** Enter your name
-- **USN:** Enter your USN
+- **Name:** Shamanth R Kotian
+- **USN:** MT26ME061
 - **Section:** 1F
 
 ## Python files
