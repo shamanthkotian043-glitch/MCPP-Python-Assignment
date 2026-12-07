@@ -9,3 +9,5 @@ for number in range(1, 11):
     for multiplier in range(1, 11):
         print(f"{number:2} x {multiplier:2} = {number * multiplier:3}")
     print()
+
+""" Q2. Nested-Loop Program """
