@@ -57,4 +57,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-""" Q1. Calculator.py """
+""" Q1. Simple Calculator """
